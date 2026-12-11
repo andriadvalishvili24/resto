@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Resto</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,500..900&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo"><img src="images/logo.svg" alt="">Resto</a>
+
+    <button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+
+    <nav class="nav">
+      <button class="nav-close" aria-label="Close menu">✕</button>
+      <a href="index.html" class="active">Menu</a>
+      <a href="cart.html">Cart</a>
+      <a href="login.html">Log in</a>
+    </nav>
+
+    <div class="overlay"></div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1 data-aos="fade-up">Our menu</h1>
+      <p class="lead" data-aos="fade-up" data-aos-delay="120">Wood-fired oven, ninety seconds, done. Pick a pizza and add it to your cart.</p>
+    </section>
+
+    <section class="products" id="products">
+      <article class="card" data-aos="fade-up" data-aos-delay="200">
+        <div class="card-img"></div>
+        <div class="card-body">
+          <h3 class="card-title">Pizza Margherita</h3>
+          <p class="card-price">15.50 ₾</p>
+          <button class="btn card-btn">Add to cart</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-brand">Resto</p>
+      <nav>
+        <a href="index.html">Menu</a>
+        <a href="cart.html">Cart</a>
+        <a href="login.html">Log in</a>
+      </nav>
+      <p>info@resto.ge<br>© 2026 Resto</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

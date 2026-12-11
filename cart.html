@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart | Resto</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,500..900&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo"><img src="images/logo.svg" alt="">Resto</a>
+
+    <button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+
+    <nav class="nav">
+      <button class="nav-close" aria-label="Close menu">✕</button>
+      <a href="index.html">Menu</a>
+      <a href="cart.html" class="active">Cart</a>
+      <a href="login.html">Log in</a>
+    </nav>
+
+    <div class="overlay"></div>
+  </header>
+
+  <main>
+    <h1>Cart</h1>
+    <div class="cart">
+      <ul class="cart-list" id="cart-list"></ul>
+      <div class="cart-empty">
+        <p>Your cart is empty.</p>
+        <a href="index.html" class="btn">Browse the menu</a>
+      </div>
+      <p class="cart-total">Total <strong id="cart-total">0 ₾</strong></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-brand">Resto</p>
+      <nav>
+        <a href="index.html">Menu</a>
+        <a href="cart.html">Cart</a>
+        <a href="login.html">Log in</a>
+      </nav>
+      <p>info@resto.ge<br>© 2026 Resto</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
