@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Resto</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,500..900&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo"><img src="images/logo.svg" alt="">Resto</a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <button class="nav-close" aria-label="Close menu">✕</button>
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="cart.html">Cart</a>
+      <a href="login.html">Log in</a>
+    </nav>
+    <div class="overlay"></div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1 data-aos="fade-up">Our menu</h1>
+      <p class="lead" data-aos="fade-up" data-aos-delay="120">Wood-fired oven, ninety seconds, done. Pick a dish and add it to your cart.</p>
+    </section>
+
+    <section class="products" id="products"></section>
+
+    <section class="story" data-aos="fade-up">
+      <div class="story-img">
+        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1200&q=80" alt="Chef cooking at a restaurant stove">
+      </div>
+      <div class="story-body">
+        <h2>Our Story</h2>
+        <p>At Resto, we believe that great food brings people together. Our chefs use only the freshest ingredients to create dishes that delight your taste buds and warm your heart.</p>
+        <a href="cart.html" class="btn">View Cart</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-brand">Resto</p>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="cart.html">Cart</a>
+        <a href="login.html">Log in</a>
+      </nav>
+      <p>info@resto.ge<br>© 2026 Resto</p>
+    </div>
+  </footer>
+</body>
+</html>

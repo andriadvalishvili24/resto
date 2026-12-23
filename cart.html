@@ -10,20 +10,20 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,500..900&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
   <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
 <body>
   <header class="header">
     <a href="index.html" class="logo"><img src="images/logo.svg" alt="">Resto</a>
-
     <button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
-
     <nav class="nav">
       <button class="nav-close" aria-label="Close menu">✕</button>
-      <a href="index.html">Menu</a>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
       <a href="cart.html" class="active">Cart</a>
       <a href="login.html">Log in</a>
     </nav>
-
     <div class="overlay"></div>
   </header>
 
@@ -33,7 +33,7 @@
       <ul class="cart-list" id="cart-list"></ul>
       <div class="cart-empty">
         <p>Your cart is empty.</p>
-        <a href="index.html" class="btn">Browse the menu</a>
+        <a href="menu.html" class="btn">Browse the menu</a>
       </div>
       <p class="cart-total">Total <strong id="cart-total">0 ₾</strong></p>
     </div>
@@ -43,15 +43,13 @@
     <div class="footer-inner">
       <p class="footer-brand">Resto</p>
       <nav>
-        <a href="index.html">Menu</a>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
         <a href="cart.html">Cart</a>
         <a href="login.html">Log in</a>
       </nav>
       <p>info@resto.ge<br>© 2026 Resto</p>
     </div>
   </footer>
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-  <script src="js/main.js"></script>
 </body>
 </html>

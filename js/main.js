@@ -7,21 +7,25 @@ function toggleMenu() {
   const isOpen = nav.classList.toggle("open");
   overlay.classList.toggle("show", isOpen);
   document.body.classList.toggle("menu-open", isOpen);
-  burger.setAttribute("aria-expanded", isOpen);
+  burger.setAttribute("aria-expanded", String(isOpen));
 }
 
-burger.addEventListener("click", toggleMenu);
-navClose.addEventListener("click", toggleMenu);
-overlay.addEventListener("click", toggleMenu);
+if (burger) {
+  burger.addEventListener("click", toggleMenu);
+}
+if (navClose) {
+  navClose.addEventListener("click", toggleMenu);
+}
+if (overlay) {
+  overlay.addEventListener("click", toggleMenu);
+}
 
-document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && nav.classList.contains("open")) toggleMenu();
-});
-
-AOS.init({
-  duration: 700,
-  easing: "ease-out-cubic",
-  once: true,
-  offset: 40,
-  disable: window.matchMedia("(prefers-reduced-motion: reduce)").matches
-});
+if (window.AOS) {
+  AOS.init({
+    duration: 700,
+    easing: "ease-out-cubic",
+    once: true,
+    offset: 40,
+    disable: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+  });
+}
